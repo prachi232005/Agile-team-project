@@ -13,3 +13,5 @@ this project is developed as part of an Agile practical assignment to understand
 # branching strategy
 - main: stable code
 - -feature branches : individual features
+# done
+completed
